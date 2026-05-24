@@ -1,0 +1,62 @@
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,12/31/2026,12/31/2027,12/31/2028,12/31/2029,12/31/2030,12/31/2031,12/31/2032,12/31/2033,12/31/2034,12/31/2035,12/31/2036,12/31/2037,12/31/2038,12/31/2039,12/31/2040
+,,,,,,,,2026,2027,2028,2029,2030,2031,2032,2033,2034,2035,2036,2037,2038,2039,2040
+,,,,,,,,,,,,,,,,,,,,,,
+,,Debt Issuance,[Flag],12/31/2026,,,,1 ,-- ,-- ,-- ,-- ,-- ,-- ,-- ,-- ,-- ,-- ,-- ,-- ,-- ,-- 
+,,Debt Term,[Flag],12/31/2026,10,12/31/2036,,-- ,1 ,1 ,1 ,1 ,1 ,1 ,1 ,1 ,1 ,1 ,-- ,-- ,-- ,-- 
+,,,,,,,,,,,,,,,,,,,,,,
+Maintenance Capex,,EBITDA,[$'000],,,,,740 ,541 ,967 ,984 ,562 ,683 ,601 ,790 ,961 ,686 ,562 ,781 ,886 ,689 ,590 
+,,,[$'000],,,,,,,,,,,,,,,,,,,
+,,CFADS,[$'000],,,,,740 ,541 ,967 ,984 ,562 ,683 ,601 ,790 ,961 ,686 ,562 ,781 ,886 ,689 ,590 
+,,Target DSCR,[x],2.00x,,,,-- ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,-- ,-- ,-- ,-- 
+,,Debt Sizing Cash Flows,[$'000],,,,,-- ,271 ,484 ,492 ,281 ,341 ,300 ,395 ,480 ,343 ,281 ,-- ,-- ,-- ,-- 
+,,,,,,,,,,,,,,,,,,,,,,
+,,Interest Rate,[%],4.0%,,,,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%,4.0%
+,,Discount Factor,[%],,,,,100.0%,96.2%,92.5%,88.9%,85.5%,82.2%,79.0%,76.0%,73.1%,70.3%,67.6%,--,--,--,--
+,,Max Debt Service,[$'000],"2,985 ",,,,-- ,260 ,447 ,437 ,240 ,281 ,237 ,300 ,351 ,241 ,190 ,-- ,-- ,-- ,-- 
+,,,,,,,,,,,,,,,,,,,,,,
+,,Debt Schedule,,,,,,,,,,,,,,,,,,,,
+,,Beginning of Period (BoP) Balance,[$'000],,,,,-- ,2985,2833,2463,2070,1872,1605,1369,1028,589,270,0,0,0,0
+,,Issuance,[$'000],"2,985 ",,,,"2,985 ",,,,,,,,,,,,,,
+,,Amortization,[$'000],,,,,-- ,(151),(370),(393),(198),(267),(236),(340),(439),(319),(270),-- ,-- ,-- ,-- 
+,,End of Period (EoP) Balance,[$'000],,,,,2985,2833,2463,2070,1872,1605,1369,1028,589,270,0,0,0,0,0
+,,,,,,,,,,,,,,,,,,,,,,
+,,Interest Expense,[$'000],,,,,-- ,119 ,113 ,99 ,83 ,75 ,64 ,55 ,41 ,24 ,11 ,-- ,-- ,-- ,-- 
+,,Amortization,[$'000],,,,,-- ,151 ,370 ,393 ,198 ,267 ,236 ,340 ,439 ,319 ,270 ,-- ,-- ,-- ,-- 
+,,Total Debt Service,[$'000],,,,,-- ,271 ,484 ,492 ,281 ,341 ,300 ,395 ,480 ,343 ,281 ,-- ,-- ,-- ,-- 
+,,Implied DSCR,[x],,,,,-- ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,2.00x ,-- ,-- ,-- ,-- 
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,"In project finance, ""sizing our debt"" means calculating the maximum amount of debt the project can safely support",,,,,,,,,,,,,,,,,,,,
+,,How much debt can the project feasibly handle? ,,,,,,,,,,,,,,,,,,,,
+,,When financing projects we determine how much debt a project can support,,,,,,,,,,,,,,,,,,,,
+,,Cash Flow Available for Debt Service,,,,,,,,,,,,,,,,,,,,
+,,Target Debt Service Coverage Ratio,,,,,,,,,,,,,,,,,,,,
+,,"The bottom number in DSCR is the annual debt service the project can afford, including interest payments and scheduled principal amortization.",,,,,,,,,,,,,,,,,,,,
+,,We then solve: What loan amount (sized debt) produces x of annual payments at the given interest rate?,,,,,,,,,,,,,,,,,,,,
+,,Debt Sizing for infrastructure typically starts with CFADS,,,,,,,,,,,,,,,,,,,,
+,,CFADS is made up of EBITDA and Maintenance Capex,,,,,,,,,,,,,,,,,,,,
+,,DSCR = CFADS / Debt,,,,,,,,,,,,,,,,,,,,
+,,Debt size is the loan amount the project can carry,,,,,,,,,,,,,,,,,,,,
+,,Max Debt Service is the maximum debt amount the company can service for the project ,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,CFADS → DSCR → Max Debt Service → Loan Amount → Debt Schedule,,,,,,,,,,,,,,,,,,,,
+,,Target DSCR is the lender requirement,,,,,,,,,,,,,,,,,,,,
+,,Debt Sizing Cash Flows is the maximum allowable annual debt service,,,,,,,,,,,,,,,,,,,,
+,,What is the Discount Factor and how does it effect the loan size?,,,,,,,,,,,,,,,,,,,,
+,,We get from DSCR to Max Debt Service with a starting target DSCR ratio (lender requirement),,,,,,,,,,,,,,,,,,,,
+,,Max Debt Service tells you how much you can pay each year. Discounting those payments tells you how much you can borrow today.,,,,,,,,,,,,,,,,,,,,
+,,The Loan Amount is after removing interest paid on yearly max debt ,,,,,,,,,,,,,,,,,,,,
+,,This number is found by discounting the principal portion of each year’s Max Debt Service.,,,,,,,,,,,,,,,,,,,,
+,,"The loan amount is only equal to the present value of principal repayments, not the full debt service.",,,,,,,,,,,,,,,,,,,,
+,,Amortization=Max Debt Service−Interest,,,,,,,,,,,,,,,,,,,,
+,,Amortization = principal portion of that affordability,,,,,,,,,,,,,,,,,,,,
+,,Loan Amount=PV(Amortization Stream),,,,,,,,,,,,,,,,,,,,
+,,What does the max debt service represent?,,,,,,,,,,,,,,,,,,,,
+,,How do we get from Max Debt Service to Loan Amount? ,,,,,,,,,,,,,,,,,,,,
+,,The Debt Schedule shows us the balance and payment schedule each year,,,,,,,,,,,,,,,,,,,,
